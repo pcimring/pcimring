@@ -10,7 +10,7 @@ Some of my recent work:
 Building LLM reasoning into products and workflows directly through a model API.
 - [Feature-Request Scoring](https://github.com/pcimring/feature-request-scoring): an LLM scores the open feature requests in a GitHub org on five dimensions and explains each score, so a product manager can rank, sort and filter the backlog. Shown on Cloudinary's public repos ([live demo](https://feature-request-scoring.vercel.app))
 - [AI-assisted payment scheduling](https://github.com/pcimring/ai-assisted-payment-scheduling): an agent that redistributes a payment schedule from plain-language chat, with every proposed number independently verified before it's shown ([live demo](https://ai-assisted-payment-scheduling.vercel.app))
-- [docs-drift-detector](https://github.com/pcimring/docs-drift-detector) (in progress): detects docs drift, tests code samples, and drafts updates with AI
+- [docs-drift-detector](https://github.com/pcimring/docs-drift-detector) (in progress): runs every code sample in a docs repo, reports the ones that fail, and drafts a fix for each
 
 #### Workflow orchestration
 - [Doc Feedback Triage](https://github.com/pcimring/doc-feedback-triage-agent): a Camunda/BPMN-driven process with a human-in-the-loop review step ([live demo](https://doc-feedback-triage-online-demo.vercel.app))
