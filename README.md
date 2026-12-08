@@ -16,6 +16,6 @@ Building LLM reasoning into products and workflows directly through a model API.
 - [Doc Feedback Triage](https://github.com/pcimring/doc-feedback-triage-agent): a Camunda/BPMN-driven process with a human-in-the-loop review step ([live demo](https://doc-feedback-triage-online-demo.vercel.app))
 
 #### Open-source docs contributions
-- [4 merged PRs in LangChain](https://github.com/langchain-ai/docs/pulls?q=is%3Apr+is%3Amerged+author%3Apcimring) and [a merged PR in Camunda](https://github.com/camunda/camunda-docs/pull/9394)
+- [4 merged PRs in LangChain](https://github.com/langchain-ai/docs/pulls?q=is%3Apr+is%3Amerged+author%3Apcimring), [2 merged PRs in Percona PostgreSQL](https://github.com/percona/postgresql-docs/pulls?q=is%3Apr+is%3Amerged+author%3Apcimring) and [a merged PR in Camunda](https://github.com/camunda/camunda-docs/pull/9394)
 
 More at my [portfolio](https://petercimring.space) · [LinkedIn](https://www.linkedin.com/in/peter-cimring)
